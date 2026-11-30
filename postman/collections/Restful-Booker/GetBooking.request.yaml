@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{baseUrl}}/booking/4"
+url: "{{baseUrl}}/booking/{{bookingid}}"
 method: GET
 scripts:
   - type: afterResponse
@@ -53,6 +53,6 @@ scripts:
 
       \    pm.expect(json.totalprice).to.be.greaterThan(300);\r
 
-      });"
+      });\r\n"
     language: text/javascript
 order: 1000

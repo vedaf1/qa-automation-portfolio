@@ -24,4 +24,8 @@ body:
     \  \"additionalneeds\": \"Breakfast\"\r
 
     }"
+scripts:
+  - type: afterResponse
+    code: pm.collectionVariables.set("bookingid", pm.response.json().bookingid);
+    language: text/javascript
 order: 2000

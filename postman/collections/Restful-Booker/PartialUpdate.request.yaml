@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/booking/{{bookingid}}"
+method: PATCH
+headers:
+  cookie: token={{token}}
+  Accept: application/json
+body:
+  type: json
+  content: '{"firstname":"Patched"}'
+order: 5000

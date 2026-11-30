@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/auth"
+method: POST
+body:
+  type: json
+  content: '{"username":"admin","password":"password123"}'
+scripts:
+  - type: afterResponse
+    code: "pm.collectionVariables.set(\"token\", pm.response.json().token);\r\n"
+    language: text/javascript
+order: 3000

@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/booking/{{bookingid}}"
+method: PUT
+headers:
+  Cookie: token={{token}}
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\": \"Red\",\r
+
+    \    \"lastname\": \"Test\",\r
+
+    \    \"totalprice\": 150,\r
+
+    \    \"depositpaid\": true,\r
+
+    \    \"bookingdates\": {\r
+
+    \        \"checkin\": \"2026-12-01\",\r
+
+    \        \"checkout\": \"2026-12-05\"\r
+
+    \    },\r
+
+    \    \"additionalneeds\": \"Dinner\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: ""
+    language: text/javascript
+order: 4000
